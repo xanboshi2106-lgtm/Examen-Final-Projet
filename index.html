@@ -9,11 +9,15 @@
 </head>
 <body>
   <!-- Question 1 -->
+   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="container header-inner">
       <p class="brand">CAMPUS <span>HORIZON</span></p>
       <nav aria-label="Navigation principale">
         <!-- Question 2 -->
+         <a href="#accueil">Accueil</a>
+         <a href="#activites">Activités</a>
+         <a href="#inscription">Inscription</a>
       </nav>
     </div>
   </header>
@@ -26,14 +30,17 @@
         <h1 id="titre-accueil">Journée portes ouvertes</h1>
         <p>Rencontrez notre équipe et découvrez des activités autour du numérique.</p>
         <!-- Question 3 -->
+        <a href="#activites" class="bouton">Voir les activités</a>
       </div>
     </section>
+
 
     <section id="activites" class="container section-block" aria-labelledby="titre-activites">
       <h2 id="titre-activites">Nos activités</h2>
       <div class="cards">
         <article class="card">
           <!-- Question 5 -->
+           <img src="assets/atelier-web.svg" alt="Atelier Web">
           <div class="card-body">
             <h3>Atelier Web</h3>
             <p>Découvrez les bases du HTML et du CSS avec une démonstration interactive.</p>
@@ -41,6 +48,7 @@
         </article>
         <article class="card">
           <!-- Question 6 -->
+           <img src="assets/atelier-reseau.svg" alt="Atelier Réseaux">
           <div class="card-body">
             <h3>Atelier Réseaux</h3>
             <p>Explorez comment les ordinateurs communiquent sur un réseau local.</p>
@@ -53,10 +61,29 @@
       <h2 id="titre-inscription">Inscription de démonstration</h2>
       <p class="note">Formulaire fictif : utilisez uniquement des données de test.</p>
       <!-- Question 7 -->
-      <!-- Question 8 -->
-      <!-- Question 9 -->
-      <!-- Question 10 -->
-      <!-- Question 11 -->
+      <form action="" method="get" aria-label="Formulaire d'inscription">
+        <!-- Question 8 -->
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" required minlength="3">
+        </div>
+        <!-- Question 9 -->
+        <div class="form-group">
+          <label for="email">Courriel</label>
+          <input type="email" id="courriel" name="courriel" required>      
+        </div>
+        <!-- Question 10 -->
+        <div class="form-group">
+          <label for="activite">Activité</label>
+          <select id="activite" name="activite" required>
+            <option value="">Choisir une activité</option>
+            <option value="web">Atelier Web</option>
+            <option value="reseaux">Atelier Réseaux</option>
+          </select>
+        </div>
+        <!-- Question 11 -->
+        <button type="submit">Envoyer</button>
+      </form>
     </section>
   </main>
   <footer class="site-footer"><p>Campus Horizon • Site pédagogique fictif • 2026</p></footer>
