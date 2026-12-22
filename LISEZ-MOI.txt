@@ -1,0 +1,9 @@
+PROJET DE DÉPART — SECTION B
+
+Ouvrez le dossier entier dans VS Code.
+Complétez uniquement le fichier index.html selon les consignes de l'examen.
+Le fichier style.css est complet et ne doit pas être modifié.
+Conservez les images dans le dossier assets/.
+N'ajoutez aucune dépendance ou bibliothèque externe.
+N'inscrivez jamais de données personnelles réelles dans le formulaire de démonstration.
+Avant toute modification du HTML, initialisez Git et créez le premier commit.
